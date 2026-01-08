@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voix Spirituelle</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(180deg, #0a0a0a, #1a1a1a);
+      color: #ffffff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+      animation: fadeIn 2s ease;
+    }
+
+    header h1 {
+      font-size: 3.2rem;
+      margin-bottom: 10px;
+      letter-spacing: 3px;
+      animation: glow 3s infinite alternate;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.85;
+      max-width: 600px;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 80px 20px;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 1s ease;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      border-left: 4px solid #c9a24d;
+      padding-left: 15px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 25px;
+      border-radius: 16px;
+      margin-bottom: 30px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    a.button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 34px;
+      background: #c9a24d;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    a.button:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 25px #c9a24d;
+    }
+
+    .youtube {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.6);
+    }
+
+    .youtube iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.9rem;
+      opacity: 0.6;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #c9a24d; }
+      to { text-shadow: 0 0 30px #c9a24d; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>VOIX SPIRITUELLE</h1>
+  <p>Messages puissants pour ceux qui sentent l'appel du réveil intérieur.</p>
+  <a href="#youtube" class="button">Voir la chaîne YouTube</a>
+</header>
+
+<section id="apropos">
+  <h2>À propos</h2>
+  <div class="card">
+    <p>
+      Voix Spirituelle est un espace de transmission, de silence et de vérité.
+      Chaque message vise à éveiller la conscience, renforcer l'âme et rappeler
+      l'essentiel dans un monde saturé de bruit.
+    </p>
+  </div>
+</section>
+
+<section id="messages">
+  <h2>Messages spirituels</h2>
+  <div class="card">
+    <h3>Le silence est une force</h3>
+    <p>
+      Celui qui comprend le silence comprend le langage de l'invisible.
+    </p>
+  </div>
+  <div class="card">
+    <h3>Ne révèle jamais ces vérités trop tôt</h3>
+    <p>
+      Certaines révélations doivent mûrir avant d'être partagées.
+    </p>
+  </div>
+</section>
+
+<section id="youtube">
+  <h2>Chaîne YouTube</h2>
+  <div class="card">
+    <p>Retrouve les messages en vidéo sur la chaîne officielle :</p>
+    <div class="youtube">
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 – Voix Spirituelle | Éveille ta conscience
+</footer>
+
+<script>
+  const sections = document.querySelectorAll('section');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }VIDEO_IDhttps://www.youtube.com/@Eveil____personnel-v8p
+    });
+  }, { threshold: 0.2 });
+
+  sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
+https://www.youtube.com/@Eveil____personnel-v8p
+<iframe src="https://www.youtube.com/embed/QWERTY123" allowfullscreen></iframe>
